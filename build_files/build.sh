@@ -37,10 +37,13 @@ dnf5 -y install libcava-devel
 dnf5 -y install app2unit
 dnf5 -y install gpu-screen-recorder-ui
 dnf5 -y install caelestia-shell caelestia-cli qtengine
-dnf5 -y install Hyprland
-dnf5 -y install hyprland-guiutils
-dnf5 -y install hyprcursor
-dnf5 -y install hyprpolkitagent
+
+# Pin the version of hyprland we're using since some compiled libraries depend on specific version
+dnf5 -y install hyprland-0.57.2-1.fc45
+dnf5 -y install hyprland-guiutils-0.2.2-2.fc45
+dnf5 -y install hyprcursor-0.1.14-1.fc45 
+dnf5 -y install hyprpolkitagent-0.2.0-2.fc45
+
 dnf5 -y install mpvpaper
 dnf5 -y install nwg-look
 dnf5 -y install qt6-qtshadertools

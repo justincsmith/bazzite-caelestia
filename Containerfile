@@ -10,7 +10,7 @@ RUN dnf5 install -y \
     git \
     qmake \
     ninja-build \
-    hyprland-devel \
+    hyprland-devel-0.57.2-1.fc45 \
     qt6-qtdeclarative-devel \
     qt6-qtshadertools-devel \
     qt6-qtquickcontrols2-devel \
@@ -43,7 +43,7 @@ RUN git clone https://github.com/AstraSuite/Atlas.git /tmp/Atlas && \
     make install PREFIX=/usr
 
 # Base Image
-FROM ghcr.io/ublue-os/bazzite-dx-gnome:stable-45.20261123
+FROM ghcr.io/ublue-os/bazzite-dx-gnome
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
